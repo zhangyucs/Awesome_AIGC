@@ -26,6 +26,7 @@
 |[:fire: Poe](https://poe.com/)|[Perplexity](https://www.perplexity.ai/)|[Forefront Ai](https://www.forefront.ai/)|
 |[:fire: QuillBot](https://quillbot.com/)|[NovelAi](https://novelai.net/)|[ChatPDF](https://www.chatpdf.com/)|
 |-|[Runway](https://app.runwayml.com/)|[codeium](https://codeium.com/)|
+|-|[LobbyClip](https://www.lobbyclip.com/)|-|
 
 ## Frameworks and Platforms
 
